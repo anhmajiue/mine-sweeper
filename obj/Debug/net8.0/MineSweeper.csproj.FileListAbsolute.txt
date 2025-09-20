@@ -1,0 +1,14 @@
+D:\Test\MineSweeper\MineSweeper\bin\Debug\net8.0\MineSweeper.exe
+D:\Test\MineSweeper\MineSweeper\bin\Debug\net8.0\MineSweeper.deps.json
+D:\Test\MineSweeper\MineSweeper\bin\Debug\net8.0\MineSweeper.runtimeconfig.json
+D:\Test\MineSweeper\MineSweeper\bin\Debug\net8.0\MineSweeper.dll
+D:\Test\MineSweeper\MineSweeper\bin\Debug\net8.0\MineSweeper.pdb
+D:\Test\MineSweeper\MineSweeper\obj\Debug\net8.0\MineSweeper.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\MineSweeper\MineSweeper\obj\Debug\net8.0\MineSweeper.AssemblyInfoInputs.cache
+D:\Test\MineSweeper\MineSweeper\obj\Debug\net8.0\MineSweeper.AssemblyInfo.cs
+D:\Test\MineSweeper\MineSweeper\obj\Debug\net8.0\MineSweeper.csproj.CoreCompileInputs.cache
+D:\Test\MineSweeper\MineSweeper\obj\Debug\net8.0\MineSweeper.dll
+D:\Test\MineSweeper\MineSweeper\obj\Debug\net8.0\refint\MineSweeper.dll
+D:\Test\MineSweeper\MineSweeper\obj\Debug\net8.0\MineSweeper.pdb
+D:\Test\MineSweeper\MineSweeper\obj\Debug\net8.0\MineSweeper.genruntimeconfig.cache
+D:\Test\MineSweeper\MineSweeper\obj\Debug\net8.0\ref\MineSweeper.dll
